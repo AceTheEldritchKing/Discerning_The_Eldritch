@@ -12,7 +12,7 @@ import io.redspace.ironsspellbooks.util.ItemPropertiesHelper;
 import net.acetheeldritchking.aces_spell_utils.items.curios.FlatCooldownPassiveAbilityCurio;
 import net.acetheeldritchking.aces_spell_utils.registries.ASAttributeRegistry;
 import net.acetheeldritchking.aces_spell_utils.utils.ASUtils;
-import net.acetheeldritchking.discerning_the_eldritch.items.custom.CursedItem;
+import net.acetheeldritchking.discerning_the_eldritch.items.custom.CursedCurioItem;
 import net.acetheeldritchking.discerning_the_eldritch.registries.ItemRegistries;
 import net.acetheeldritchking.discerning_the_eldritch.utils.DTERarities;
 import net.minecraft.core.Holder;
@@ -28,7 +28,7 @@ import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import top.theillusivec4.curios.api.SlotContext;
 
 @EventBusSubscriber
-public class TheThornRingCurio extends FlatCooldownPassiveAbilityCurio implements CursedItem {
+public class TheThornRingCurio extends FlatCooldownPassiveAbilityCurio implements CursedCurioItem {
     public TheThornRingCurio() {
         super(ItemPropertiesHelper.equipment().stacksTo(1).fireResistant().rarity(DTERarities.APOTHIC_RARITY_PROXY.getValue()), Curios.RING_SLOT);
     }

@@ -9,7 +9,6 @@ import io.redspace.ironsspellbooks.capabilities.magic.MagicManager;
 import io.redspace.ironsspellbooks.damage.ISSDamageTypes;
 import io.redspace.ironsspellbooks.damage.SpellDamageSource;
 import io.redspace.ironsspellbooks.entity.spells.ChainLightning;
-import io.redspace.ironsspellbooks.item.curios.CurioBaseItem;
 import io.redspace.ironsspellbooks.particle.BlastwaveParticleOptions;
 import net.acetheeldritchking.aces_spell_utils.utils.ASUtils;
 import net.acetheeldritchking.discerning_the_eldritch.DiscerningTheEldritch;
@@ -17,7 +16,7 @@ import net.acetheeldritchking.discerning_the_eldritch.entity.mobs.bosses.apostle
 import net.acetheeldritchking.discerning_the_eldritch.entity.mobs.bosses.ascended_one.AscendedOneBoss;
 import net.acetheeldritchking.discerning_the_eldritch.entity.spells.cataclysm_blade_projectile.CataclysmBladeSmallProjectile;
 import net.acetheeldritchking.discerning_the_eldritch.entity.spells.gore_bile.GoreBileAoE;
-import net.acetheeldritchking.discerning_the_eldritch.items.custom.CursedItem;
+import net.acetheeldritchking.discerning_the_eldritch.items.custom.CursedCurioItem;
 import net.acetheeldritchking.discerning_the_eldritch.items.spellbooks.DiaryOfDecaySpellbook;
 import net.acetheeldritchking.discerning_the_eldritch.items.spellbooks.StormWeaverTomeSpellbook;
 import net.acetheeldritchking.discerning_the_eldritch.items.weapons.*;
@@ -42,7 +41,6 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.EventPriority;
@@ -633,9 +631,9 @@ public class ServerEvents {
 
         var cursedItem = curio.getItem();
 
-        if (cursedItem instanceof CursedItem)
+        if (cursedItem instanceof CursedCurioItem)
         {
-            if (slotContext.identifier().equals(((CursedItem) cursedItem).getIdentifier()))
+            if (slotContext.identifier().equals(((CursedCurioItem) cursedItem).getIdentifier()))
             {
                 if (wearer.getData(IS_INSANE))
                 {

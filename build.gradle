@@ -4,6 +4,13 @@ plugins {
     id 'net.neoforged.moddev' version '1.0.20'
 }
 
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
+
 tasks.named('wrapper', Wrapper).configure {
     distributionType = Wrapper.DistributionType.BIN
 }
